@@ -1,1 +1,1 @@
-# Foody---Restaurant-Template
+# Foody-Restaurant-Template
